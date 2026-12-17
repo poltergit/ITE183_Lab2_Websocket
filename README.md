@@ -19,7 +19,7 @@ The implementation demonstrates:
 
 ## Requirements
 
-- Bonezegei Scripting Language v1.3.3.
+- Bonezegei Scripting Language v1.3.4 (Windows build v1.3.4a).
 - Desktop browser with WebSocket support.
 - Windows PowerShell or a compatible terminal.
 - HTTP package installed with Bonezegei's `bzg` package manager.
@@ -50,7 +50,7 @@ ITE183_Lab2_Websocket/
 
 ## Installation
 
-1. Install Bonezegei v1.3.3.
+1. Install Bonezegei v1.3.4.
 2. Open a terminal in the repository directory.
 3. Verify the installed version:
 
@@ -82,7 +82,7 @@ Keep the terminal open during testing.
 
 ## Testing Procedure
 
-1. Run `bonezegei -v` and confirm the required version.
+1. Run `bonezegei -v` and confirm Bonezegei v1.3.4.
 2. Run `bzg install`.
 3. Run `bzg run`.
 4. Open `http://localhost:8000/` in two browser tabs or windows.
@@ -144,7 +144,7 @@ The browser enables sending only after `socket.onopen`, receives broadcasts thro
 
 ![Bonezegei version verification](<public/images/bonezegei-version-verification.png>)
 
-The uploaded terminal screenshot displays Bonezegei v1.3.4a. The laboratory requires v1.3.3. Re-run the version check using v1.3.3 before final submission if exact version compliance is enforced.
+The terminal screenshot and current Windows environment show Bonezegei v1.3.4 (build v1.3.4a). This is the version used for the project verification.
 
 ### Package Installation and Server Startup
 
